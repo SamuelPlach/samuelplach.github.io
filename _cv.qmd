@@ -92,6 +92,54 @@ February 2025–present
 - **Collaborators:** Javier Garcia-Bernardo (Utrecht University); Zachary Parolin (Oxford University); Arnstein Aassve (Bocconi University); Ben Rosche (NYU Abu Dhabi).
 - **Funding (among other sources):** Bocconi Senior Grant (SNetMob); €9,877; PI: A. Aassve.
 
+### Survey design and data collection
+
+::: {.cv-entry}
+**Rockwool Transition to Adulthood survey** · Rockwool Foundation; PI: Arnstein Aassve  
+November 2026
+
+- Around 66,000 respondents (aged 18–35 and 48–65) across 11 countries: Germany, Denmark, Finland, Sweden, Norway, Italy, Poland, the United Kingdom, the United States, South Korea, and China.
+:::
+
+::: {.cv-entry}
+**UNFPA Demographic Futures Survey** · UNFPA; Main External Advisor: Arnstein Aassve  
+Q4 2025–Q1 2026
+
+- 108,926 respondents (aged 18–39) in 73 countries and territories.
+- Contributor to the UNFPA report *Lives, Choices and Futures* (July 2026).
+:::
+
+::: {.cv-entry}
+**LANA Life-course Attitudes and Norms on Age survey** · Age-IT PNRR; PI: Letizia Mencarini  
+January 2026
+
+- Around 28,600 respondents (aged 20–45) in the United States, Italy, Spain, France, China, Chile, and Mexico.
+:::
+
+::: {.cv-entry}
+**Fer-Mo Fertility Motivations survey** · Italy’s PRIN 2022; PI: Letizia Mencarini  
+May 2025
+
+- 8,334 respondents (aged 20–44) in Italy, Germany, the United States, and Argentina.
+- Data used in [Aassve et al., *PNAS* 2026](#paper-parenthood).
+:::
+
+::: {.cv-entry}
+**ITNF Italian Trust-Networks-Fertility survey** · Bocconi University; PI: Arnstein Aassve  
+October 2024
+
+- 1,620 respondents (aged 20–55) in Italy.
+- Data used in [Plach et al., *Demographic Research* 2026](#paper-ideal-children).
+:::
+
+::: {.cv-entry}
+**Family Ideals survey** · Pooled funding across Bocconi, Harvard, Princeton, UPenn, and NUS  
+December 2021–February 2022
+
+- 20,141 respondents (aged 25–50) in the United States, Italy, Spain, Norway, South Korea, Japan, Singapore, and urban China.
+- Data used in [Aassve et al., *PNAS* 2024](#paper-family-ideals).
+:::
+
 ### Research visits & conferences & referee reviews
 
 #### Research visits
@@ -147,20 +195,33 @@ On **12 November 2026**, I presented my own work at the INET Inequality seminar,
 
 #### Selected conference presentations
 
-- **EPC (European Population Conference) 2026** · Bologna · 3–6 June 2026.
-- **RC28 (Social Stratification) Spring Meeting 2026** · Sevilla · 20–22 May 2026.
-- **Dondena Workshop on Population and Social Dynamics** · Milan · 11 December 2025.
-- **PopDays 2025** · Cagliari · 4–6 June 2025.
-- **PAA (Population Association of America) Annual Meeting 2025** · Washington DC · 10–13 April 2025.
-- **RC28 (Social Stratification) Spring Meeting 2025** · Università Degli Studi Di Milano · 25–27 March 2025.
-- **Post-Modern Ideals of Family? Results from Eight Low Fertility Countries** · Bocconi University, Milan · 18–19 December 2025.
-- **EPC (European Population Conference) 2024** · Edinburgh · 12–15 June 2024.
-- **Inaugural Dondena-Cornell Gathering (DOCG)** · Rocca Grimalda · 9–12 June 2024.
+- [**Dondena Workshop on Population and Social Dynamics**]{#talk-dondena-2026} · Milan · 9 December 2026.  
+  [Paper: [Social Networks and Intergenerational Mobility: Neighborhood and School Peer Effects](#paper-peer-effects)]{.talk-paper}
+- [**EPC (European Population Conference) 2026**]{#talk-epc-2026} · Bologna · 3–6 June 2026.  
+  [Paper: [How large is the Fertility Gap between People’s Ideals and Realizations and What Explains it?](#paper-fertility-gap)]{.talk-paper}
+- [**RC28 (Social Stratification) Spring Meeting 2026**]{#talk-rc28-2026} · Sevilla · 20–22 May 2026.  
+  [Paper: [Social Networks and Intergenerational Mobility: Neighborhood and School Peer Effects](#paper-peer-effects)]{.talk-paper}
+- [**Dondena Workshop on Population and Social Dynamics**]{#talk-dondena-2025} · Milan · 11 December 2025.  
+  [Paper: [What is People’s Ideal Number of Children and do They Achieve It?](#paper-ideal-children) (in press, *Demographic Research*)]{.talk-paper}
+- [**PopDays 2025**]{#talk-popdays-2025} · Cagliari · 4–6 June 2025.  
+  [Papers: [Social Capital, Automation, and Intergenerational Mobility](#paper-automation); [Resilient Citizens in Resilient Societies: The Determinants of Individuals’ Resilience](#paper-resilience)]{.talk-paper}
+- [**PAA (Population Association of America) Annual Meeting 2025**]{#talk-paa-2025} · Washington DC · 10–13 April 2025.  
+  [Paper: [Social Capital, Automation, and Intergenerational Mobility](#paper-automation)]{.talk-paper}
+- [**RC28 (Social Stratification) Spring Meeting 2025**]{#talk-rc28-2025} · Università Degli Studi Di Milano · 25–27 March 2025.  
+  [Paper: [Social Capital, Automation, and Intergenerational Mobility](#paper-automation)]{.talk-paper}
+- [**Post-Modern Ideals of Family? Results from Eight Low Fertility Countries**]{#talk-postmodern-2025} · Bocconi University, Milan · 18–19 December 2025.  
+  [Paper: [What is People’s Ideal Number of Children and do They Achieve It?](#paper-ideal-children) (in press, *Demographic Research*)]{.talk-paper}
+- [**EPC (European Population Conference) 2024**]{#talk-epc-2024} · Edinburgh · 12–15 June 2024.  
+  [Paper: [Resilient Citizens in Resilient Societies: The Determinants of Individuals’ Resilience](#paper-resilience)]{.talk-paper}
+- [**Inaugural Dondena-Cornell Gathering (DOCG)**]{#talk-docg-2024} · Rocca Grimalda · 9–12 June 2024.  
+  [Paper: [Social Networks and Intergenerational Mobility: Neighborhood and School Peer Effects](#paper-peer-effects) (first descriptives on the population network)]{.talk-paper}
 
 #### Selected seminar presentations
 
-- **INET Inequality Seminar: Social Networks and Intergenerational Mobility—Neighborhood and School Peer Effects** · Institute for New Economic Thinking (INET), University of Oxford · 12 November 2026.
-- **Young Complexity Researcher Lunch: Social Networks and Intergenerational Mobility** · CCSS, Utrecht University · 3 December 2025.
+- [**INET Inequality Seminar: Social Networks and Intergenerational Mobility—Neighborhood and School Peer Effects**]{#talk-inet-2026} · Institute for New Economic Thinking (INET), University of Oxford · 12 November 2026.  
+  [Paper: [Social Networks and Intergenerational Mobility: Neighborhood and School Peer Effects](#paper-peer-effects)]{.talk-paper}
+- [**Young Complexity Researcher Lunch: Social Networks and Intergenerational Mobility**]{#talk-ccss-2025} · Centre for Complex Systems Studies (CCSS), Utrecht University · 3 December 2025.  
+  [Papers: [Social Networks and Intergenerational Mobility: Neighborhood and School Peer Effects](#paper-peer-effects); [Social Capital, Automation, and Intergenerational Mobility](#paper-automation); [Social Networks and the Gap between Fertility Ideals and Realizations](#paper-networks-fertility-gap)]{.talk-paper}
 
 #### Summer schools
 

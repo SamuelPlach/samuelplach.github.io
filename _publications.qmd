@@ -1,6 +1,6 @@
 ### Journal articles
 
-::: {.publication}
+::: {#paper-ideal-children .publication}
 ::: {.pub-year}
 2026 · In press
 :::
@@ -10,6 +10,10 @@
 **Plach, S.**, A. Aassve, L. Mencarini.
 
 *Demographic Research*.
+
+::: {.pub-presented}
+Presented at: [Post-Modern Ideals of Family? workshop, Milan, 2025](#talk-postmodern-2025) · [Dondena Workshop on Population and Social Dynamics, Milan, 2025](#talk-dondena-2025)
+:::
 :::
 
 ::: {.publication}
@@ -160,7 +164,7 @@ The COVID-19 pandemic opened a polycrisis of interrelated disruptions and compou
 
 :::
 
-::: {.publication}
+::: {#paper-parenthood .publication}
 ::: {.pub-year}
 2026
 :::
@@ -212,7 +216,7 @@ Fertility rates are declining across much of the globe, yet the forces driving t
 
 :::
 
-::: {.publication}
+::: {#paper-family-ideals .publication}
 ::: {.pub-year}
 2024
 :::

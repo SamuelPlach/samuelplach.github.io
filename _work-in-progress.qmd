@@ -1,7 +1,11 @@
-::: {.publication .work-paper}
+::: {#paper-peer-effects .publication .work-paper}
 #### Social Networks and Intergenerational Mobility: Neighborhood and School Peer Effects
 
 **Plach, S.**, J. Garcia-Bernardo, B. Rosche.
+
+::: {.pub-presented}
+Presented at: [Dondena Workshop on Population and Social Dynamics, Milan, 2026](#talk-dondena-2026) · [INET Inequality Seminar, Oxford, 2026](#talk-inet-2026) · [RC28 Spring Meeting, Sevilla, 2026](#talk-rc28-2026) · [Young Complexity Researcher Lunch, Utrecht, 2025](#talk-ccss-2025) · [Inaugural Dondena-Cornell Gathering, Rocca Grimalda, 2024](#talk-docg-2024) (first descriptives on the population network)
+:::
 :::
 
 ::: {.publication .work-paper}
@@ -10,10 +14,14 @@
 **Plach, S.**, J. Garcia-Bernardo, B. Rosche, Z. Parolin.
 :::
 
-::: {.publication .work-paper}
+::: {#paper-automation .publication .work-paper}
 #### Social Capital, Automation, and Intergenerational Mobility
 
 **Plach, S.**, Z. Parolin.
+
+::: {.pub-presented}
+Presented at: [Young Complexity Researcher Lunch, Utrecht, 2025](#talk-ccss-2025) · [PopDays, Cagliari, 2025](#talk-popdays-2025) · [PAA Annual Meeting, Washington DC, 2025](#talk-paa-2025) · [RC28 Spring Meeting, Milan, 2025](#talk-rc28-2025)
+:::
 :::
 
 ::: {.publication .work-paper}
@@ -24,6 +32,16 @@ R&R
 #### Occupational AI Exposure and the Reconfiguration of Class Inequalities in Perceived Job Insecurity
 
 Bellani, D., H. Bogusz, **S. Plach**.
+:::
+
+::: {#paper-resilience .publication .work-paper}
+#### Resilient Citizens in Resilient Societies: The Determinants of Individuals’ Resilience
+
+**Plach, S.**, A. Aassve.
+
+::: {.pub-presented}
+Presented at: [PopDays, Cagliari, 2025](#talk-popdays-2025) · [EPC, Edinburgh, 2024](#talk-epc-2024)
+:::
 :::
 
 ::: {.publication .work-paper}
@@ -38,10 +56,14 @@ Bellani, D., H. Bogusz, **S. Plach**.
 Park, H., N. Cavalli, **S. Plach**, S. Y. Yoon.
 :::
 
-::: {.publication .work-paper}
+::: {#paper-fertility-gap .publication .work-paper}
 #### How large is the Fertility Gap between People’s Ideals and Realizations and What Explains it?
 
 **Plach, S.**, E. Latora, A. Aassve, L. Mencarini.
+
+::: {.pub-presented}
+Presented at: [EPC, Bologna, 2026](#talk-epc-2026)
+:::
 :::
 
 ::: {.publication .work-paper}
@@ -50,10 +72,14 @@ Park, H., N. Cavalli, **S. Plach**, S. Y. Yoon.
 **Plach, S.**, E. Latora, A. Aassve, L. Mencarini.
 :::
 
-::: {.publication .work-paper}
+::: {#paper-networks-fertility-gap .publication .work-paper}
 #### Social Networks and the Gap between Fertility Ideals and Realizations
 
 Latora, E., **S. Plach**, A. Aassve, L. Mencarini.
+
+::: {.pub-presented}
+Presented at: [Young Complexity Researcher Lunch, Utrecht, 2025](#talk-ccss-2025)
+:::
 :::
 
 ::: {.publication .work-paper}

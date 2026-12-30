@@ -28,6 +28,9 @@ format:
     link-external-newwindow: true
     anchor-sections: true
     include-after-body: _lightbox.html
+    include-in-header:
+      text: |
+        <meta name="google-site-verification" content="A6cekVfX2EMxVQuczQpssMwscDB-UCu1z2qqU3BN9Bw" />
 
 language:
   search-text-placeholder: Search this website

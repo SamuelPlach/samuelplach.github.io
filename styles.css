@@ -183,6 +183,7 @@ body { padding-top: 0 !important; }
 
 /* Talk <-> paper cross-references (December 2026). */
 .pub-presented p { color: var(--muted); font-size: .8rem; line-height: 1.5; margin: .35rem 0 0; }
-.talk-paper { display: inline-block; color: var(--muted); font-size: .8rem; line-height: 1.5; margin-top: .1rem; }
+li:has(> .talk-paper) { margin-bottom: .8rem; line-height: 1.6; }
+.talk-paper { display: block; color: var(--muted); font-size: .8rem; line-height: 1.45; margin-top: .05rem; }
 .pub-presented a, .talk-paper a { color: inherit; text-decoration: underline; text-decoration-color: #b9c4bf; text-underline-offset: 2px; }
 .pub-presented a:hover, .talk-paper a:hover { color: var(--accent); }

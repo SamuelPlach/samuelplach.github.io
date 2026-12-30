@@ -4,7 +4,7 @@
 **Plach, S.**, J. Garcia-Bernardo, B. Rosche.
 
 ::: {.pub-presented}
-Presented at: [Dondena Workshop on Population and Social Dynamics, Milan, 2026](#talk-dondena-2026) · [INET Inequality Seminar, Oxford, 2026](#talk-inet-2026) · [RC28 Spring Meeting, Sevilla, 2026](#talk-rc28-2026) · [Young Complexity Researcher Lunch, Utrecht, 2025](#talk-ccss-2025) · [Inaugural Dondena-Cornell Gathering, Rocca Grimalda, 2024](#talk-docg-2024) (first descriptives on the population network)
+I presented this paper at: [Dondena Workshop on Population and Social Dynamics, Milan, 2026](#talk-dondena-2026) · [INET Inequality Seminar, Oxford, 2026](#talk-inet-2026) · [RC28 Spring Meeting, Sevilla, 2026](#talk-rc28-2026) · [Young Complexity Researcher Lunch, Utrecht, 2025](#talk-ccss-2025) · [Inaugural Dondena-Cornell Gathering, Rocca Grimalda, 2024](#talk-docg-2024) (first descriptives on the population network)
 :::
 :::
 
@@ -20,7 +20,7 @@ Presented at: [Dondena Workshop on Population and Social Dynamics, Milan, 2026](
 **Plach, S.**, Z. Parolin.
 
 ::: {.pub-presented}
-Presented at: [Young Complexity Researcher Lunch, Utrecht, 2025](#talk-ccss-2025) · [PopDays, Cagliari, 2025](#talk-popdays-2025) · [PAA Annual Meeting, Washington DC, 2025](#talk-paa-2025) · [RC28 Spring Meeting, Milan, 2025](#talk-rc28-2025)
+I presented this paper at: [Young Complexity Researcher Lunch, Utrecht, 2025](#talk-ccss-2025) · [PopDays, Cagliari, 2025](#talk-popdays-2025) · [PAA Annual Meeting, Washington DC, 2025](#talk-paa-2025) · [RC28 Spring Meeting, Milan, 2025](#talk-rc28-2025)
 :::
 :::
 
@@ -40,7 +40,7 @@ Bellani, D., H. Bogusz, **S. Plach**.
 **Plach, S.**, A. Aassve.
 
 ::: {.pub-presented}
-Presented at: [PopDays, Cagliari, 2025](#talk-popdays-2025) · [EPC, Edinburgh, 2024](#talk-epc-2024)
+I presented this paper at: [PopDays, Cagliari, 2025](#talk-popdays-2025) · [EPC, Edinburgh, 2024](#talk-epc-2024)
 :::
 :::
 
@@ -62,7 +62,7 @@ Park, H., N. Cavalli, **S. Plach**, S. Y. Yoon.
 **Plach, S.**, E. Latora, A. Aassve, L. Mencarini.
 
 ::: {.pub-presented}
-Presented at: [EPC, Bologna, 2026](#talk-epc-2026)
+I presented this paper at: [EPC, Bologna, 2026](#talk-epc-2026)
 :::
 :::
 
@@ -78,7 +78,7 @@ Presented at: [EPC, Bologna, 2026](#talk-epc-2026)
 Latora, E., **S. Plach**, A. Aassve, L. Mencarini.
 
 ::: {.pub-presented}
-Presented at: [Young Complexity Researcher Lunch, Utrecht, 2025](#talk-ccss-2025)
+I presented this paper at: [Young Complexity Researcher Lunch, Utrecht, 2025](#talk-ccss-2025)
 :::
 :::
 

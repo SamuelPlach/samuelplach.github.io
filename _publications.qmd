@@ -26,6 +26,18 @@
 
 ::: {.publication}
 ::: {.pub-year}
+2026 · In press
+:::
+
+#### Beyond Parents? Prediction Gaps in University Completion Using Population-Scale Networks and Flexible Machine Learning
+
+Garcia-Bernardo, J., E. Jaspers, W. Machado, **S. Plach**, E. J. van Leeuwen.
+
+*Socius: Sociological Research for a Dynamic World*. DOI: 10.1177/23780231261518260.
+:::
+
+::: {.publication}
+::: {.pub-year}
 2026
 :::
 

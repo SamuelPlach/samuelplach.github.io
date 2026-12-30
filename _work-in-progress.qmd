@@ -1,6 +1,12 @@
 ::: {.publication .work-paper}
 #### Social Networks and Intergenerational Mobility: Neighborhood and School Peer Effects
 
+**Plach, S.**, J. Garcia-Bernardo, B. Rosche.
+:::
+
+::: {.publication .work-paper}
+#### How and for Whom Do Peers Matter? Mechanisms and Heterogeneity in Neighborhood and School Peer Effects on Intergenerational Mobility
+
 **Plach, S.**, J. Garcia-Bernardo, B. Rosche, Z. Parolin.
 :::
 
@@ -8,16 +14,6 @@
 #### Social Capital, Automation, and Intergenerational Mobility
 
 **Plach, S.**, Z. Parolin.
-:::
-
-::: {.publication .work-paper}
-::: {.pub-year}
-R&R
-:::
-
-#### Beyond Parents? Prediction Gaps in University Completion Using Population-Scale Networks and Flexible Machine Learning
-
-Garcia-Bernardo, J., E. Jaspers, W. Machado, **S. Plach**, E. J. van Leeuwen.
 :::
 
 ::: {.publication .work-paper}
@@ -58,4 +54,14 @@ Park, H., N. Cavalli, **S. Plach**, S. Y. Yoon.
 #### Social Networks and the Gap between Fertility Ideals and Realizations
 
 Latora, E., **S. Plach**, A. Aassve, L. Mencarini.
+:::
+
+::: {.publication .work-paper}
+::: {.pub-year}
+R&R
+:::
+
+#### The Gender of Gender Equality: The Type of Equality Matters for Fertility
+
+**Plach, S.**, A. Aassve, L. Mencarini.
 :::

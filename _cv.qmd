@@ -1,6 +1,6 @@
 [Download my CV (PDF)](cv.pdf){.btn .btn-primary}
 
-CV updated 7 November 2026.
+CV updated 30 December 2026.
 
 ### Education
 
@@ -101,11 +101,11 @@ February 2025–present
 **6 October–5 December 2026**  
 [Institute for New Economic Thinking (INET)](https://www.inet.ox.ac.uk/people/samuel-plach) and [Department of Social Policy and Intervention (DSPI)](https://www.spi.ox.ac.uk/)
 
-I am currently visiting Zach Parolin at INET Oxford to explore how social networks shape intergenerational mobility. Conversations across INET, the Department of Social Policy and Intervention (DSPI), and Nuffield College are bringing fresh perspectives to my projects—and making this an especially exciting place to develop new ideas.
+From October to December 2026, I visited Zach Parolin at INET Oxford to explore how social networks shape intergenerational mobility. Conversations across INET, the Department of Social Policy and Intervention (DSPI), and Nuffield College brought fresh perspectives to my projects—and made it an especially exciting place to develop new ideas.
 
-A highlight has been the chance to join discussions spanning education, inequality, demography, and the future of social science. At Nuffield, I attended Douglas Harris’s talk, [“The US (and UK) Schooling Markets: Vouchers and Other Alternatives to Public Schools”](https://www.nuffield.ox.ac.uk/news-events/events-and-seminars/the-us-and-uk-schooling-markets-mt26-week-1/), as well as Sociology Seminar Series talks by Tom Emery, [“Building on Shifting Sands: Social Science Infrastructure for Secure and Responsible AI Workflows”](https://www.nuffield.ox.ac.uk/news-events/events-and-seminars/sociology-seminar-mt26-week-1/), and Emma Zang, [“Demographic Constraint: Why Aging Societies Struggle to Invest in the Future”](https://www.nuffield.ox.ac.uk/news-events/events-and-seminars/sociology-seminar-mt26-week-3/). Other highlights include Sylvia Walby’s DSPI-organised Sidney Ball Lecture, [“What is violence? How should it be measured? What are the implications for policy to halve violence against women and girls in ten years?”](https://www.spi.ox.ac.uk/sidney-ball-memorial-lectures), and a roundtable discussion with Paul Krugman at INET, among many other seminars.
+A highlight was the chance to join discussions spanning education, inequality, demography, and the future of social science. At Nuffield, I attended Douglas Harris’s talk, [“The US (and UK) Schooling Markets: Vouchers and Other Alternatives to Public Schools”](https://www.nuffield.ox.ac.uk/news-events/events-and-seminars/the-us-and-uk-schooling-markets-mt26-week-1/), as well as Sociology Seminar Series talks by Tom Emery, [“Building on Shifting Sands: Social Science Infrastructure for Secure and Responsible AI Workflows”](https://www.nuffield.ox.ac.uk/news-events/events-and-seminars/sociology-seminar-mt26-week-1/), and Emma Zang, [“Demographic Constraint: Why Aging Societies Struggle to Invest in the Future”](https://www.nuffield.ox.ac.uk/news-events/events-and-seminars/sociology-seminar-mt26-week-3/). Other highlights include Sylvia Walby’s DSPI-organised Sidney Ball Lecture, [“What is violence? How should it be measured? What are the implications for policy to halve violence against women and girls in ten years?”](https://www.spi.ox.ac.uk/sidney-ball-memorial-lectures), and a roundtable discussion with Paul Krugman at INET, among many other seminars.
 
-On **12 November 2026**, I am excited to present my own work at INET on social network effects on intergenerational mobility, focusing on my project on neighbourhood and school peer effects. I look forward to sharing the project and hearing new perspectives from the Oxford community.
+On **12 November 2026**, I presented my own work at the INET Inequality seminar, focusing on my project on neighbourhood and school peer effects on intergenerational mobility. It was a great opportunity to share the project and to hear new perspectives from the Oxford community.
 
 <div class="media-grid photo-grid" data-gallery="oxford">
 <figure class="media-card">
@@ -150,7 +150,7 @@ On **12 November 2026**, I am excited to present my own work at INET on social n
 - **EPC (European Population Conference) 2026** · Bologna · 3–6 June 2026.
 - **RC28 (Social Stratification) Spring Meeting 2026** · Sevilla · 20–22 May 2026.
 - **Dondena Workshop on Population and Social Dynamics** · Milan · 11 December 2025.
-- **PopDays 2026** · Cagliari · 4–6 June 2025.
+- **PopDays 2025** · Cagliari · 4–6 June 2025.
 - **PAA (Population Association of America) Annual Meeting 2025** · Washington DC · 10–13 April 2025.
 - **RC28 (Social Stratification) Spring Meeting 2025** · Università Degli Studi Di Milano · 25–27 March 2025.
 - **Post-Modern Ideals of Family? Results from Eight Low Fertility Countries** · Bocconi University, Milan · 18–19 December 2025.
@@ -159,6 +159,7 @@ On **12 November 2026**, I am excited to present my own work at INET on social n
 
 #### Selected seminar presentations
 
+- **INET Inequality Seminar: Social Networks and Intergenerational Mobility—Neighborhood and School Peer Effects** · Institute for New Economic Thinking (INET), University of Oxford · 12 November 2026.
 - **Young Complexity Researcher Lunch: Social Networks and Intergenerational Mobility** · CCSS, Utrecht University · 3 December 2025.
 
 #### Summer schools
